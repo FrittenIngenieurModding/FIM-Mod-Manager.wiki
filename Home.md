@@ -19,7 +19,7 @@ Ist die Prüfung der Datei erfolgreich, kann der Dialog mit der Schaltfläche **
 
 ![](https://fritteningenieur.de/wp-content/uploads/2022/10/main_form.png)
 
-Das Hauptfenster ist in vier Bereiche unterteilt. Oben findet man die **Einstellungen** sowie alle Aktionen für Mod-Ordner bzw. Server. Zudem kann hier der LS22 gestartet werden (dazu später mehr). Mit der Schaltfläche Bugreport wird der Bugreport auf GitHub geöffnet. _Wenn Ihr Probleme habt, Euch weitere Features wünscht, oder Hilfe braucht, nutzt gerne den Bugreport!_
+Das Hauptfenster ist in vier Bereiche unterteilt. Oben findet man die **Einstellungen** sowie alle Aktionen für Mod-Ordner bzw. Server. Zudem kann hier der LS22 gestartet werden (dazu später mehr). Mit der Schaltfläche Bugreport wird der Bugreport auf GitHub geöffnet. _Wenn Ihr Probleme habt, Euch weitere Features wünscht, oder Hilfe braucht, nutzt gerne den Bugreport oder die Discussions!_
 
 Wenn Ihr meine Arbeit richtig toll findet, dann könnt Ihr gerne die Schaltfläche **Spenden** benutzen und mir einen Kaffee ausgeben! Vielen Dank schon jetzt an jeden Spender!
 
