@@ -47,3 +47,9 @@ Diese Option wird über die **Einstellungen** im Hauptfenster erreicht. Im neuen
 ## FTP-Server anlegen
 
 ## GameSettings 
+
+# Automatisches Update
+
+Der FIM Mod Manager bietet die Möglichkeit eines automatischen Updates. Bei jedem Systemstart wird automatisch geprüft, ob auf GitHub eine neue Version verfügbar ist. Sollte eine neue Version verfügbar sein, wird dies durch die grüne Schaltfläche in der Taskleiste angezeigt. 
+
+Ein Klick auf die Schaltfläche schließt den Mod Manager und öffnet den Updater, der automatisch die neuste Version herunterlädt und installiert. Anschließend wird der Mod Manager wieder gestartet. Der ganze Prozess dauert nur wenige Sekunden.
