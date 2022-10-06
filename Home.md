@@ -36,7 +36,8 @@ In der Statusleiste unten wird der aktuelle Status vom LS22 angezeigt. Auf dem B
 # Einstellungen
 ## FTP-Server anlegen
 
-## Neue Mod-Ordner anlegen
+## Mod-Ordner verwalten
+### Neue Mod-Ordner anlegen
 
 Nicht selten kommt es vor, dass man mehrere Spielstände hat und entsprechend viele Mods zu den Spielständen. Daher bietet der Mod Manager die Möglichkeit beliebig viele Mod-Ordner anzulegen und zu verwalten.
 
@@ -48,10 +49,10 @@ Diese Option wird über die **Einstellungen** im Hauptfenster erreicht. Im neuen
 
 Ein Klick auf **Speichern** legt den neuen Mod-Ordner im Dateisystem an und trägt diesen im Mod Manager ein.
 
-## Mod-Ordner bearbeiten
+### Mod-Ordner bearbeiten
 Um einen Mod-Ordner zu bearbeiten, muss dieser zunächst in der linken Liste mit einem Doppelklick ausgewählt werden. Nun können Name und FTP-Server angepasst werden. Die Änderungen werden mit **Speichern** übernommen.
 
-## Mod-Ordner löschen
+### Mod-Ordner löschen
 
 Um einen Mod-Ordner zu löschen, muss dieser zunächst in der linken Liste mit einem Doppelklick ausgewählt werden. Die Schaltfläche **Mod-Ordner löschen** löscht nach einer Rückfrage den Ordner inkl. aller Mods von der Festplatte!
 
