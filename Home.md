@@ -34,6 +34,19 @@ Rechts werden Informationen zu Mods angezeigt. Ein Doppelklick auf einen lokalen
 In der Statusleiste unten wird der aktuelle Status vom LS22 angezeigt. Auf dem Bild steht aktuell inaktiv. Der LS22 läuft also aktuell nicht. Wird er gestartet, wechselt die Anzeige zu aktiv und ist grün hinterlegt.
 
 # Einstellungen
+## Allgemeine Einstellungen
+
+![](https://fritteningenieur.de/wp-content/uploads/2022/10/settings_allgemein-1.png)
+
+**Zum aktiven Mod-Ordner gehörenden FTP-Server beim Programmstart automatisch laden**: Diese Feld sorgt dafür, dass der Mod Manager beim Starten automatisch den zum aktiven Mod-Ordner gehörenden FTP-Server verbindet. Dies setzt voraus, dass dem Mod-Ordner auch ein FTP-Server hinterlegt ist.
+
+**Beim Programmstart alle Mod-Ordner mit dem Stand auf dem FTP-Server synchronisieren**: Ist diese Einstellung aktiv, werden alle Mod-Ordner mit dem hinterlegten FTP-Server beim Programmstart synchronisiert.
+
+**Beim Programmstart fragen, ob die Mod-Ordner synchronisiert werden sollen**: Während des Programmstarts fragt der Mod Manager, ob die Ordner wirklich synchronisiert werden sollen.
+
+Wurde der LS22 über Steam installiert, kann der Haken bei **Landwirtschafts Simulator läuft über Steam** gesetzt werden. Bei einer normalen Installation muss der Pfad ausgewählt werden. Dies geschieht über die Schaltfläche mit den 3 Punkten neben dem leeren Textfeld. Es ist die **FarmingSimulator2022.exe** auszuwählen!
+
+
 ## FTP-Server verwalten
 ### FTP-Server anlegen
 Über den Menüpunkt **Einstellungen** vom Hauptfenster, kann der Tab **FTP-Server** geöffnet werden.
@@ -50,17 +63,19 @@ Das Feld _Bezeichnung_ ist für die eindeutige Wiedererkennung des Servers im Mo
 
 Im Feld _Server (IP oder URL)_ wird die vom Anbieter angegebene URL oder IP-Adresse eingetragen.
 
-Der _Port_ in den meisten Fällen die Nummer 21.
+Der _Port_ in den meisten Fällen die Nummer 21. Dieser kann aber abweichen!
 
 Für den _Pfad_ ist etwas Eigenleistung nötig, denn dieser wird in der Regel nicht bekannt gegeben. Dafür bietet sich ein FTP-Client wie FileZilla an. Einige Anbieter haben auch einen Online-FTP-Zugang über den der Pfad zum Mod-Ordner ausgelesen werden kann. 
 
 Für die Funktion vom Mod Manager ist es sehr wichtig, dass der Pfad zum Mod-Ordner auf dem Server mit einem **/** beginnt und endet!
 
-Hier eine Liste der bislang bekannten FTP-Server in Verbindung mit dem Server-Hoster:
+Hier eine Liste der bislang bekannten FTP-Server in Verbindung mit dem Server-Hoster (kein Gewähr):
 
 Dawn-Server: /ls2022/gameProfile/mods/
 
 VeryGames: /games/FarmingSimulator22/mods/
+
+GPORTAL: Funktioniert aktuell noch nicht!
 
 _Benutzername_ und _Passwort_ gibt es dann wieder vom Hoster.
 
