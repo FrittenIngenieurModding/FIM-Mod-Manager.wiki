@@ -7,7 +7,7 @@ Im Folgenden wird die grundlegende Funktionsweise vom Mod Manager für den Landw
 ## Erster Start
 Wird der Mod Manager zum ersten Mal gestartet, wird das folgende Fenster angezeigt.
 
-![](https://fritteningenieur.de/wp-content/uploads/2022/10/erster_start_nosteam.png)
+![](https://fritteningenieur.de/wp-content/uploads/2022/10/erster_start.png)
 
 In der Regel findet der Mod Manager den Pfad zum Mod-Verzeichnis sowie zur gameSettings.xml automatisch. Sollten die Pfade nicht gefunden werden, sind die Felder leer, die Hinweistexte rot und die Schaltflächen mit den 3 Punkten neben den Textfeldern aktiviert. In diesem Fall müssen die Pfade manuell ausgewählt werden.
 
@@ -34,7 +34,42 @@ Rechts werden Informationen zu Mods angezeigt. Ein Doppelklick auf einen lokalen
 In der Statusleiste unten wird der aktuelle Status vom LS22 angezeigt. Auf dem Bild steht aktuell inaktiv. Der LS22 läuft also aktuell nicht. Wird er gestartet, wechselt die Anzeige zu aktiv und ist grün hinterlegt.
 
 # Einstellungen
-## FTP-Server anlegen
+## FTP-Server verwalten
+### FTP-Server anlegen
+Über den Menüpunkt **Einstellungen** vom Hauptfenster, kann der Tab **FTP-Server** geöffnet werden.
+
+FTP-Server werden im Wesentlichen für den Multiplayer genutzt. In der Regel stellt jeder Anbieter von Gaming Servern für den LS22 die Zugangsdaten für den FTP-Server zur Verfügung.
+
+Um einen neuen Server anzulegen, wird die Schaltfläche **Neuen Server anlegen** betätigt. 
+
+**Achtung: Damit die Verbindung funktioniert, müssen alle Felder ausgefüllt werden!**
+
+![](https://fritteningenieur.de/wp-content/uploads/2022/10/ftp_server_Settings.png)
+
+Das Feld _Bezeichnung_ ist für die eindeutige Wiedererkennung des Servers im Mod Manager und kann später nicht mehr geändert werden. Hier kann ein freier Name eingegeben werden.
+
+Im Feld _Server (IP oder URL)_ wird die vom Anbieter angegebene URL oder IP-Adresse eingetragen.
+
+Der _Port_ in den meisten Fällen die Nummer 21.
+
+Für den _Pfad_ ist etwas Eigenleistung nötig, denn dieser wird in der Regel nicht bekannt gegeben. Dafür bietet sich ein FTP-Client wie FileZilla an. Einige Anbieter haben auch einen Online-FTP-Zugang über den der Pfad zum Mod-Ordner ausgelesen werden kann. 
+
+Für die Funktion vom Mod Manager ist es sehr wichtig, dass der Pfad zum Mod-Ordner auf dem Server mit einem **/** beginnt und endet!
+
+Hier eine Liste der bislang bekannten FTP-Server in Verbindung mit dem Server-Hoster:
+
+Dawn-Server: /ls2022/gameProfile/mods/
+
+VeryGames: /games/FarmingSimulator22/mods/
+
+_Benutzername_ und _Passwort_ gibt es dann wieder vom Hoster.
+
+### FTP-Server bearbeiten
+Um einen FTP-Server zu bearbeiten, muss dieser zunächst in der linken Liste mit einem Doppelklick ausgewählt werden. Nun können alle Felder, bis auf die Bezeichnung, bearbeitet werden. Die Änderungen werden mit **Speichern** übernommen.
+
+### FTP-Server löschen
+
+Um einen FTP-Server zu löschen, muss dieser zunächst in der linken Liste mit einem Doppelklick ausgewählt werden. Die Schaltfläche **FTP-Server löschen** löscht nach einer Rückfrage den FTP-Server aus dem Mod Manager. Die Mods auf dem Server bleiben erhalten.
 
 ## Mod-Ordner verwalten
 ### Neue Mod-Ordner anlegen
@@ -64,5 +99,7 @@ Um einen Mod-Ordner zu löschen, muss dieser zunächst in der linken Liste mit e
 # Automatisches Update
 
 Der FIM Mod Manager bietet die Möglichkeit eines automatischen Updates. Bei jedem Systemstart wird automatisch geprüft, ob auf GitHub eine neue Version verfügbar ist. Sollte eine neue Version verfügbar sein, wird dies durch die grüne Schaltfläche in der Taskleiste angezeigt. 
+
+![](https://fritteningenieur.de/wp-content/uploads/2022/10/updater_button.png)
 
 Ein Klick auf die Schaltfläche schließt den Mod Manager und öffnet den Updater, der automatisch die neuste Version herunterlädt und installiert. Anschließend wird der Mod Manager wieder gestartet. Der ganze Prozess dauert nur wenige Sekunden.
