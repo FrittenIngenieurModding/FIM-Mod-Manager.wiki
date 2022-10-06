@@ -19,7 +19,9 @@ Ist die Prüfung der Datei erfolgreich, kann der Dialog mit der Schaltfläche **
 
 ![](https://fritteningenieur.de/wp-content/uploads/2022/10/main_form.png)
 
-Das Hauptfenster ist in vier Bereiche unterteilt. Oben findet man die **Einstellungen** sowie alle Aktionen für Mod-Ordner bzw. Server.
+Das Hauptfenster ist in vier Bereiche unterteilt. Oben findet man die **Einstellungen** sowie alle Aktionen für Mod-Ordner bzw. Server. Zudem kann hier der LS22 gestartet werden (dazu später mehr). Mit der Schaltfläche Bugreport wird der Bugreport auf GitHub geöffnet. _Wenn Ihr Probleme habt, Euch weitere Features wünscht, oder Hilfe braucht, nutzt gerne den Bugreport!_
+
+Wenn Ihr meine Arbeit richtig toll findet, dann könnt Ihr gerne die Schaltfläche **Spenden** benutzen und mir einen Kaffee ausgeben! Vielen Dank schon jetzt an jeden Spender!
 
 Der linke Bereich **Lokale Mods** zeigt den aktiven Mod-Ordner, welcher in der Verzeichnisstruktur dem Ordner **mods** entspricht. 
 
@@ -31,7 +33,16 @@ Rechts werden Informationen zu Mods angezeigt. Ein Doppelklick auf einen lokalen
 
 In der Statusleiste unten wird der aktuelle Status vom LS22 angezeigt. Auf dem Bild steht aktuell inaktiv. Der LS22 läuft also aktuell nicht. Wird er gestartet, wechselt die Anzeige zu aktiv und ist grün hinterlegt.
 
+# Einstellungen
 ## Neue Mod-Ordner anlegen
+
+Nicht selten kommt es vor, dass man mehrere Spielstände hat und entsprechend viele Mods zu den Spielständen. Daher bietet der Mod Manager die Möglichkeit beliebig viele Mod-Ordner anzulegen und zu verwalten.
+
+Diese Option wird über die **Einstellungen** im Hauptfenster erreicht. Im neuen Fenster auf den Tab **Mod-Ordner** wechseln. Nun ist die nachfolgend gezeigte Ansicht zu sehen.
+
+![](https://fritteningenieur.de/wp-content/uploads/2022/10/mod_ordner.png)
+
+
 
 ## FTP-Server anlegen
 
