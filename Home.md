@@ -7,7 +7,7 @@ Im Folgenden wird die grundlegende Funktionsweise vom Mod Manager für den Landw
 ## Erster Start
 Wird der Mod Manager zum ersten Mal gestartet, wird das folgende Fenster angezeigt.
 
-![](https://fritteningenieur.de/wp-content/uploads/2022/10/erster_start.png)
+![](https://fritteningenieur.de/wp-content/uploads/2022/11/erster_start_nosteam.png)
 
 In der Regel findet der Mod Manager den Pfad zum Mod-Verzeichnis sowie zur gameSettings.xml automatisch. Sollten die Pfade nicht gefunden werden, sind die Felder leer, die Hinweistexte rot und die Schaltflächen mit den 3 Punkten neben den Textfeldern aktiviert. In diesem Fall müssen die Pfade manuell ausgewählt werden.
 
@@ -17,7 +17,7 @@ Ist die Prüfung der Datei erfolgreich, kann der Dialog mit der Schaltfläche **
 
 ## Hauptfenster
 
-![](https://fritteningenieur.de/wp-content/uploads/2022/10/main_form.png)
+![](https://fritteningenieur.de/wp-content/uploads/2022/11/main_form.png)
 
 Das Hauptfenster ist in vier Bereiche unterteilt. Oben findet man die **Einstellungen** sowie alle Aktionen für Mod-Ordner bzw. Server. Zudem kann hier der LS22 gestartet werden (dazu später mehr). Mit der Schaltfläche Bugreport wird der Bugreport auf GitHub geöffnet. _Wenn Ihr Probleme habt, Euch weitere Features wünscht, oder Hilfe braucht, nutzt gerne den Bugreport oder die Discussions!_
 
@@ -36,7 +36,7 @@ In der Statusleiste unten wird der aktuelle Status vom LS22 angezeigt. Auf dem B
 # Einstellungen
 ## Allgemeine Einstellungen
 
-![](https://fritteningenieur.de/wp-content/uploads/2022/10/settings_allgemein-1.png)
+![](https://fritteningenieur.de/wp-content/uploads/2022/11/settings_allgemein.png)
 
 **Zum aktiven Mod-Ordner gehörenden FTP-Server beim Programmstart automatisch laden**: Diese Feld sorgt dafür, dass der Mod Manager beim Starten automatisch den zum aktiven Mod-Ordner gehörenden FTP-Server verbindet. Dies setzt voraus, dass dem Mod-Ordner auch ein FTP-Server hinterlegt ist.
 
@@ -57,7 +57,7 @@ Um einen neuen Server anzulegen, wird die Schaltfläche **Neuen Server anlegen**
 
 **Achtung: Damit die Verbindung funktioniert, müssen alle Felder ausgefüllt werden!**
 
-![](https://fritteningenieur.de/wp-content/uploads/2022/10/ftp_server_Settings.png)
+![](https://fritteningenieur.de/wp-content/uploads/2022/11/ftp_server_Settings.png)
 
 Das Feld _Bezeichnung_ ist für die eindeutige Wiedererkennung des Servers im Mod Manager und kann später nicht mehr geändert werden. Hier kann ein freier Name eingegeben werden.
 
@@ -93,7 +93,7 @@ Nicht selten kommt es vor, dass man mehrere Spielstände hat und entsprechend vi
 
 Diese Option wird über die **Einstellungen** im Hauptfenster erreicht. Im neuen Fenster auf den Tab **Mod-Ordner** wechseln. Nun ist die nachfolgend gezeigte Ansicht zu sehen.
 
-![](https://fritteningenieur.de/wp-content/uploads/2022/10/mod_ordner.png)
+![](https://fritteningenieur.de/wp-content/uploads/2022/11/mod_ordner.png)
 
 Über die Schaltfläche **Neuen Mod-Ordner anlegen** kann ein neuer Ordner angelegt werden. Hierzu muss der Name für den neuen Ordner eingetragen werden. Die Auswahl eines FTP-Servers ist optional. Dieser kann auch zu einem späteren Zeitpunkt eingetragen werden.
 
@@ -115,6 +115,6 @@ Um einen Mod-Ordner zu löschen, muss dieser zunächst in der linken Liste mit e
 
 Der FIM Mod Manager bietet die Möglichkeit eines automatischen Updates. Bei jedem Systemstart wird automatisch geprüft, ob auf GitHub eine neue Version verfügbar ist. Sollte eine neue Version verfügbar sein, wird dies durch die grüne Schaltfläche in der Taskleiste angezeigt. 
 
-![](https://fritteningenieur.de/wp-content/uploads/2022/10/updater_button.png)
+![](https://fritteningenieur.de/wp-content/uploads/2022/11/updater_button.png)
 
 Ein Klick auf die Schaltfläche schließt den Mod Manager und öffnet den Updater, der automatisch die neuste Version herunterlädt und installiert. Anschließend wird der Mod Manager wieder gestartet. Der ganze Prozess dauert nur wenige Sekunden.
