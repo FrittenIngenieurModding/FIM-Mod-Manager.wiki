@@ -75,7 +75,7 @@ Dawn-Server: /ls2022/gameProfile/mods/
 
 VeryGames: /games/FarmingSimulator22/mods/
 
-GPORTAL: Funktioniert aktuell noch nicht!
+GPORTAL: folgt...
 
 _Benutzername_ und _Passwort_ gibt es dann wieder vom Hoster.
 
