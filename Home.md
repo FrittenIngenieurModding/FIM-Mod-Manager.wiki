@@ -120,3 +120,11 @@ Der FIM Mod Manager bietet die Möglichkeit eines automatischen Updates. Bei jed
 ![](https://fritteningenieur.de/wp-content/uploads/2022/11/updater_button.png)
 
 Ein Klick auf die Schaltfläche schließt den Mod Manager und öffnet den Updater, der automatisch die neuste Version herunterlädt und installiert. Anschließend wird der Mod Manager wieder gestartet. Der ganze Prozess dauert nur wenige Sekunden.
+
+# Mod Ordner umschalten
+
+![](https://fritteningenieur.de/wp-content/uploads/2022/11/change_modfolder.png)
+
+# Neue Mods installieren
+
+![](https://fritteningenieur.de/wp-content/uploads/2022/11/install_new_mods.png)
