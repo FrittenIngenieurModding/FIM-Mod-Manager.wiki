@@ -111,6 +111,8 @@ Um einen Mod-Ordner zu löschen, muss dieser zunächst in der linken Liste mit e
 
 ## GameSettings 
 
+![](https://fritteningenieur.de/wp-content/uploads/2022/11/gamesettings.png)
+
 # Automatisches Update
 
 Der FIM Mod Manager bietet die Möglichkeit eines automatischen Updates. Bei jedem Systemstart wird automatisch geprüft, ob auf GitHub eine neue Version verfügbar ist. Sollte eine neue Version verfügbar sein, wird dies durch die grüne Schaltfläche in der Taskleiste angezeigt. 
